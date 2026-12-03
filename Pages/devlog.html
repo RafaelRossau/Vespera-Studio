@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Diário de desenvolvimento técnico e artístico da Vespera Interactive.">
+    <title>Devlog | Vespera Interactive</title>
+    <link rel="stylesheet" href="/Scripts/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">VESPERA<span>.dev</span></a>
+            <button class="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">☰</button>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="/Pages/jogos.html">Jogos</a></li>
+                    <li><a href="/Pages/devlog.html">Devlog</a></li>
+                    <li><a href="/Pages/contato.html" class="active">Contato & Beta</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container narrow-container">
+            <h1 class="section-title">Diário de Desenvolvimento</h1>
+            <p class="section-subtitle">Registros técnicos sobre arquitetura, iluminação e design de áudio.</p>
+
+            <article class="devlog-post card">
+                <time datetime="2026-11-18" class="meta">18 de Novembro de 2026 • Engenharia</time>
+                <h2>Otimizando iluminação dinâmica 2D sem matar a taxa de quadros</h2>
+                <p>Durante os testes de <em>Eco do Subsolo</em> em máquinas integradas, percebemos gargalos no cálculo
+                    de sombras em tempo real. Substituímos o raycasting por malhas de oclusão pré-calculadas, reduzindo
+                    o uso de GPU em 42%.</p>
+            </article>
+
+            <article class="devlog-post card">
+                <time datetime="2026-10-29" class="meta">29 de Outubro de 2026 • Game Design</time>
+                <h2>Como projetar puzzles que respeitam a inteligência do jogador</h2>
+                <p>Em <em>Protocolo Zero</em>, eliminamos tutoriais invasivos. Todas as pistas estão embutidas nos
+                    manuais técnicos dentro do próprio terminal, exigindo leitura atenta e dedução lógica.</p>
+            </article>
+
+            <article class="devlog-post card">
+                <time datetime="2026-10-05" class="meta">05 de Outubro de 2026 • Áudio</time>
+                <h2>Gravando efeitos sonoros analógicos com objetos domésticos</h2>
+                <p>Para criar a ambiência metálica dos corredores, utilizamos gravações processadas de molas de aço,
+                    tubos de PVC e sintetizadores FM de baixa fidelidade.</p>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Vespera Interactive. Projeto acadêmico de Desenvolvimento Web.</p>
+            <div class="external-links">
+                <a href="https://store.steampowered.com" target="_blank" rel="noopener noreferrer">Steam</a>
+                <a href="https://itch.io" target="_blank" rel="noopener noreferrer">Itch.io</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/Scripts/script.js"></script>
+</body>
+
+</html>
